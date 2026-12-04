@@ -11,23 +11,6 @@ void greatest_divisor() {
     (void)a;
 }
 
-void collect_triples() {
-    std::vector<int> values;
-    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
-    int total = 0;
-    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
-    (void)total;
-}
-
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void reverse_digits() {
     int n = 12345;
     int reversed = 0;
@@ -39,19 +22,13 @@ void reverse_digits() {
 }
 
 extern "C" int calm_meadow();
-extern "C" void serene_compass();
-extern "C" void subtle_ember();
-extern "C" void bright_crescent();
-extern "C" void lunar_haven();
+extern "C" void still_beacon();
+extern "C" void lucid_quartz();
 
 int main() {
     greatest_divisor();
-    collect_triples();
-    is_palindrome();
     reverse_digits();
-    serene_compass();
-    subtle_ember();
-    bright_crescent();
-    lunar_haven();
+    still_beacon();
+    lucid_quartz();
     return calm_meadow();
 }
